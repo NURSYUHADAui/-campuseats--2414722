@@ -30,9 +30,7 @@ Vendor 1, **Kafe Mahallah Asiah** (`2414722-kafe-asiah`), is my own shop: 8 item
 
 ## Other vendors
 
-TODO before submitting: keep ONE of these lines and delete the other.
-- Vendors 2–4 (Kafe Mahallah Aminah, Halimah and Asma) were also written by me.
-- Vendors 2–4 from <matric> and <matric> (data only).
+Vendors 2–4 (Kafe Mahallah Aminah, Halimah and Asma) were also written by me. No shops were copied from classmates.
 
 ## Personal feature (matric digit 2): Sort by price or popularity
 
