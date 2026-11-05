@@ -7,6 +7,7 @@ import CartPage from './pages/CartPage.jsx'
 import OrdersPage from './pages/OrdersPage.jsx'
 import NotFoundPage from './pages/NotFoundPage.jsx'
 
+
 function App() {
   return (
     <BrowserRouter>

@@ -1,16 +1,41 @@
-# React + Vite
+# CampusEats (BICS 3301)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A campus food-ordering web app built with React 19, Vite and React Router.
+Author: Nursyuhada Athirah binti Supardi (2414722)
 
-Currently, two official plugins are available:
+## Run it
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```bash
+npm install
+npm run dev     # http://localhost:5173
+npm run lint
+npm run build
+```
 
-## React Compiler
+## Pages
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Route | Page |
+|---|---|
+| `/` | Vendor list |
+| `/vendor/:id` | One vendor's menu, with the sort dropdown |
+| `/cart` | Cart and checkout form |
+| `/orders` | Placed orders |
+| anything else | 404 page |
 
-## Expanding the ESLint configuration
+Menus are loaded from `public/api/vendors.json`. The cart and orders live in `CartProvider` and are saved to localStorage, so they survive a refresh.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## My shop
+
+Vendor 1, **Kafe Mahallah Asiah** (`2414722-kafe-asiah`), is my own shop: 8 items in 4 categories (Burgers, Wraps, Sides, Drinks).
+
+## Other vendors
+
+TODO before submitting: keep ONE of these lines and delete the other.
+- Vendors 2–4 (Kafe Mahallah Aminah, Halimah and Asma) were also written by me.
+- Vendors 2–4 from <matric> and <matric> (data only).
+
+## Personal feature (matric digit 2): Sort by price or popularity
+
+- `src/components/SortSelect.jsx`: the controlled "Sort by" dropdown.
+- `src/utils/sortMenu.js`: returns a sorted copy of a menu (price low to high, high to low, or popular first).
+- `src/pages/VendorPage.jsx`: keeps the choice with `useLocalStorage('campuseats-sort')`, so it stays across vendors and refreshes.
