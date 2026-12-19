@@ -58,3 +58,14 @@ Add a new section every week, before you tag. Did not use AI? Write "None" under
 - One thing the AI got wrong and how I fixed it:
   - Its first Week 4 version put the sort dropdown and comparator inside VendorPage, which does not meet the rubric's "personal feature built as its own component(s)". I extracted SortSelect and sortMenu.
   - Its tag commands included `git push origin --delete react-done` before the tag had ever been pushed, which gave an error. I skipped that line and pushed the tag with `git push origin react-done`.
+  ## Weeks 5–8 (Firebase)
+- Tool(s): Claude
+- What I asked for:
+  - The personal feature steps for digit 2 (sort by price or popularity) for Weeks 5–8.
+  - Help with errors: missing "test:run" script, "No test files found", and the Firestore "Database ID '(default)' is not available" error.
+- What I kept, changed or rejected, and why:
+  - Kept the lab-sheet structure (services layer, useSubscription, batch writes, the Lab 7 rules with TODOs 4–6 completed).
+  - Added a numeric `popularity` to every menu item in vendors.json, because `orderBy('popularity')` leaves out documents without that field.
+  - I did the Firebase console steps myself: .env.local, enabling Auth, creating the database, seeding, making my account admin, giving my shop to my vendor test account, publishing the rules, Rules Playground tests and deploying.
+- One thing the AI got wrong and how I fixed it:
+  - Its first version of some hooks called setState directly inside useEffect, which ESLint (react-hooks/set-state-in-effect) reported as errors. The setLoading/setError calls were moved into the reload handler, and lint, tests and the build were re-run.

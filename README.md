@@ -1,3 +1,5 @@
+**Live site:** https://campuseats-2414722.web.app
+
 # CampusEats (BICS 3301)
 
 A campus food-ordering web app built with React 19, Vite and React Router.
