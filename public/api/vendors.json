@@ -1,191 +1,27 @@
 [
-  {
-    "id": "2414722-kafe-asiah",
-    "name": "Kafe Mahallah Asiah",
-    "location": "Mahallah Asiah, Ground Floor",
-    "openHours": "10:00 am - 10:00 pm",
-    "isOpen": true,
-    "menu": [
-      {
-        "id": "2414722-asi-1",
-        "name": "Chicken Sandwich",
-        "description": "Sandwich with fried chicken",
-        "price": 5,
-        "category": "Burgers",
-        "popular": true,
-        "available": true
-      },
-      {
-        "id": "2414722-asi-2",
-        "name": "Chicken Mixed",
-        "description": "Mixed fried chicken and fries",
-        "price": 5,
-        "category": "Sides",
-        "popular": false,
-        "available": true
-      },
-      {
-        "id": "2414722-asi-3",
-        "name": "Chicken Wrap",
-        "description": "Wrap with fried chicken",
-        "price": 6,
-        "category": "Wraps",
-        "popular": true,
-        "available": true
-      },
-      {
-        "id": "2414722-asi-4",
-        "name": "Beef Burger",
-        "description": "Grilled beef patty with cheese",
-        "price": 5,
-        "category": "Burgers",
-        "popular": false,
-        "available": true
-      },
-      {
-        "id": "2414722-asi-5",
-        "name": "Beef Mixed",
-        "description": "Mixed grilled beef and fries",
-        "price": 6,
-        "category": "Sides",
-        "popular": true,
-        "available": true
-      },
-      {
-        "id": "2414722-asi-6",
-        "name": "Beef Wrap",
-        "description": "Wrap with beef patty and lettuce",
-        "price": 6,
-        "category": "Wraps",
-        "popular": false,
-        "available": true
-      },
-      {
-        "id": "2414722-asi-7",
-        "name": "Iced Lemon Tea",
-        "description": "Chilled lemon tea",
-        "price": 2.5,
-        "category": "Drinks",
-        "popular": false,
-        "available": true
-      },
-      {
-        "id": "2414722-asi-8",
-        "name": "Milo Ais",
-        "description": "Iced chocolate malt drink",
-        "price": 3,
-        "category": "Drinks",
-        "popular": true,
-        "available": true
-      }
-    ]
-  },
-  {
-    "id": "2414722-kafe-aminah",
-    "name": "Kafe Mahallah Aminah",
-    "location": "Mahallah Aminah, Ground Floor",
-    "openHours": "8:00 am - 9:00 pm",
-    "isOpen": true,
-    "menu": [
-      {
-        "id": "2414722-ami-1",
-        "name": "Nasi Ayam Penyet",
-        "description": "Smashed fried chicken with sambal and rice",
-        "price": 9,
-        "category": "Rice",
-        "popular": true,
-        "available": true
-      },
-      {
-        "id": "2414722-ami-2",
-        "name": "Air Bandung",
-        "description": "Rose syrup with milk",
-        "price": 3,
-        "category": "Drinks",
-        "popular": false,
-        "available": true
-      },
-      {
-        "id": "2414722-ami-3",
-        "name": "Nasi Ayam Butter",
-        "description": "Fried chicken with butter sauce and rice",
-        "price": 6,
-        "category": "Rice",
-        "popular": false,
-        "available": true
-      }
-    ]
-  },
-  {
-    "id": "2414722-kafe-halimah",
-    "name": "Kafe Mahallah Halimah",
-    "location": "Mahallah Halimah, Ground Floor",
-    "openHours": "8:00 am - 10:00 pm",
-    "isOpen": true,
-    "menu": [
-      {
-        "id": "2414722-hali-1",
-        "name": "Shawarma Ayam",
-        "description": "Chicken shawarma",
-        "price": 6,
-        "category": "Wraps",
-        "popular": true,
-        "available": true
-      },
-      {
-        "id": "2414722-hali-2",
-        "name": "Bakso",
-        "description": "Rice noodles with beef broth and beef balls",
-        "price": 5,
-        "category": "Noodles",
-        "popular": false,
-        "available": true
-      },
-      {
-        "id": "2414722-hali-3",
-        "name": "Shawarma Daging",
-        "description": "Beef shawarma",
-        "price": 7,
-        "category": "Wraps",
-        "popular": false,
-        "available": true
-      }
-    ]
-  },
-  {
-    "id": "2414722-kafe-asma",
-    "name": "Kafe Mahallah Asma",
-    "location": "Mahallah Asma, Ground Floor",
-    "openHours": "8:00 am - 10:00 pm",
-    "isOpen": true,
-    "menu": [
-      {
-        "id": "2414722-asm-1",
-        "name": "Nasi Ayam Kunyit",
-        "description": "Turmeric fried chicken with sambal and rice",
-        "price": 6,
-        "category": "Rice",
-        "popular": false,
-        "available": true
-      },
-      {
-        "id": "2414722-asm-2",
-        "name": "Air Kelapa",
-        "description": "Coconut water",
-        "price": 3,
-        "category": "Drinks",
-        "popular": true,
-        "available": true
-      },
-      {
-        "id": "2414722-asm-3",
-        "name": "Nasi Ayam Gepuk",
-        "description": "Smashed fried chicken with sambal and rice",
-        "price": 7,
-        "category": "Rice",
-        "popular": false,
-        "available": true
-      }
-    ]
-  }
+  {"id": "2414722-kafe-asiah", "name": "Kafe Mahallah Asiah", "location": "Mahallah Asiah, Ground Floor", "openHours": "10:00 am - 10:00 pm", "isOpen": true, "menu": [
+    {"id": "2414722-asi-1", "name": "Chicken Sandwich", "description": "Sandwich with fried chicken", "price": 5, "category": "Burgers", "popular": true, "available": true, "popularity": 90},
+    {"id": "2414722-asi-2", "name": "Chicken Mixed", "description": "Mixed fried chicken and fries", "price": 5, "category": "Sides", "popular": false, "available": true, "popularity": 37},
+    {"id": "2414722-asi-3", "name": "Chicken Wrap", "description": "Wrap with fried chicken", "price": 6, "category": "Wraps", "popular": true, "available": true, "popularity": 84},
+    {"id": "2414722-asi-4", "name": "Beef Burger", "description": "Grilled beef patty with cheese", "price": 5, "category": "Burgers", "popular": false, "available": true, "popularity": 31},
+    {"id": "2414722-asi-5", "name": "Beef Mixed", "description": "Mixed grilled beef and fries", "price": 6, "category": "Sides", "popular": true, "available": true, "popularity": 78},
+    {"id": "2414722-asi-6", "name": "Beef Wrap", "description": "Wrap with beef patty and lettuce", "price": 6, "category": "Wraps", "popular": false, "available": true, "popularity": 25},
+    {"id": "2414722-asi-7", "name": "Iced Lemon Tea", "description": "Chilled lemon tea", "price": 2.5, "category": "Drinks", "popular": false, "available": true, "popularity": 22},
+    {"id": "2414722-asi-8", "name": "Milo Ais", "description": "Iced chocolate malt drink", "price": 3, "category": "Drinks", "popular": true, "available": true, "popularity": 69}
+  ]},
+  {"id": "2414722-kafe-aminah", "name": "Kafe Mahallah Aminah", "location": "Mahallah Aminah, Ground Floor", "openHours": "8:00 am - 9:00 pm", "isOpen": true, "menu": [
+    {"id": "2414722-ami-1", "name": "Nasi Ayam Penyet", "description": "Smashed fried chicken with sambal and rice", "price": 9, "category": "Rice", "popular": true, "available": true, "popularity": 90},
+    {"id": "2414722-ami-2", "name": "Air Bandung", "description": "Rose syrup with milk", "price": 3, "category": "Drinks", "popular": false, "available": true, "popularity": 37},
+    {"id": "2414722-ami-3", "name": "Nasi Ayam Butter", "description": "Fried chicken with butter sauce and rice", "price": 6, "category": "Rice", "popular": false, "available": true, "popularity": 34}
+  ]},
+  {"id": "2414722-kafe-halimah", "name": "Kafe Mahallah Halimah", "location": "Mahallah Halimah, Ground Floor", "openHours": "8:00 am - 10:00 pm", "isOpen": true, "menu": [
+    {"id": "2414722-hali-1", "name": "Shawarma Ayam", "description": "Chicken shawarma", "price": 6, "category": "Wraps", "popular": true, "available": true, "popularity": 90},
+    {"id": "2414722-hali-2", "name": "Bakso", "description": "Rice noodles with beef broth and beef balls", "price": 5, "category": "Noodles", "popular": false, "available": true, "popularity": 37},
+    {"id": "2414722-hali-3", "name": "Shawarma Daging", "description": "Beef shawarma", "price": 7, "category": "Wraps", "popular": false, "available": true, "popularity": 34}
+  ]},
+  {"id": "2414722-kafe-asma", "name": "Kafe Mahallah Asma", "location": "Mahallah Asma, Ground Floor", "openHours": "8:00 am - 10:00 pm", "isOpen": true, "menu": [
+    {"id": "2414722-asm-1", "name": "Nasi Ayam Kunyit", "description": "Turmeric fried chicken with sambal and rice", "price": 6, "category": "Rice", "popular": false, "available": true, "popularity": 40},
+    {"id": "2414722-asm-2", "name": "Air Kelapa", "description": "Coconut water", "price": 3, "category": "Drinks", "popular": true, "available": true, "popularity": 87},
+    {"id": "2414722-asm-3", "name": "Nasi Ayam Gepuk", "description": "Smashed fried chicken with sambal and rice", "price": 7, "category": "Rice", "popular": false, "available": true, "popularity": 34}
+  ]}
 ]
